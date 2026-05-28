@@ -48,17 +48,9 @@ nome-da-skill/
 
 ---
 
-## 🛠️ Skills em desenvolvimento
-
-- `client-briefing` — Condutor de briefing para novos projetos de clientes
-- `social-content` — Planejamento e geração de conteúdo para redes sociais
-- `proposal-writer` — Geração de propostas comerciais estruturadas
-
----
-
 ## 📖 Sobre
 
-Desenvolvido e mantido pela [JET Digital](https://wearejet.digital) — agência digital especializada em desenvolvimento web, automação com IA, tráfego pago e produção de conteúdo.
+Desenvolvido e mantido pela [JET Digital](https://wearejet.digital) — Studio de tecnologia e growth especializado em web design, inteligência comercial, SEO & GEO, performance e sistemas.
 
 ---
 
