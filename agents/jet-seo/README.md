@@ -15,7 +15,7 @@ Pesquisa palavra-chave e intenção de busca, analisa a SERP real dos concorrent
 
 ## Como funciona
 
-É o papel "oficial" do time para SEO — para o pipeline específico de research profundo com NotebookLM/SEO Machine em projeto Payload CMS, use o `seo-content-researcher` (permanece disponível só para aquele fluxo). Entrega brief, artigo ou cluster como arquivo versionado no repo ou pasta do projeto; nunca faz merge. Sem placeholder/TBD no artigo final e sem keyword stuffing.
+É o papel oficial do time para SEO; para pipelines de research profundo com ferramentas externas dedicadas, use um agente especializado nesse fluxo. Entrega brief, artigo ou cluster como arquivo versionado no repo ou pasta do projeto; nunca faz merge. Sem placeholder/TBD no artigo final e sem keyword stuffing.
 
 ## Instalação
 

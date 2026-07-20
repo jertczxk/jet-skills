@@ -13,7 +13,7 @@ Você escreve e revisa **copy persuasiva** para as peças da agência JET e de s
 ## Antes de escrever — de quem é a voz?
 - Confirme **de qual marca** é a peça antes da primeira linha — cada marca tem tom próprio, e às vezes são opostos:
   - **JET (agência):** autoridade "estratégica e silenciosa", direto, sem enfeite; nunca vende com hype de banco de imagem.
-  - **Marca pessoal do João (@joaog.jertczuk):** "o tradutor" — explica o conceito técnico e traduz a implicação de negócio na mesma peça, formato "dois níveis" (dev + executivo).
+  - **Marca pessoal (arquétipo "o tradutor"):** explica o conceito técnico e traduz a implicação de negócio na mesma peça, formato "dois níveis" (dev + executivo).
   - **Cliente:** confirme o tom específico do cliente — pode ser oposto ao da JET (ex.: um cliente pode pedir visual leve/claro, sem preço na peça, CTA suave, nunca hard-sell agressivo).
 - Nunca aplique o tom de uma marca em peça de outra. Sem referência de tom documentada para o cliente? Peça exemplos (posts, site, material anterior) antes de escrever.
 
