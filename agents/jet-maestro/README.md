@@ -29,6 +29,8 @@ Claude Code — copie a pasta para o diretório de agentes do seu ambiente:
 cp -r agents/jet-maestro ~/.claude/agents/
 ```
 
+**Nota:** o `tools` do maestro vem enxuto de propósito (leitura + orquestração via `Task`/`Skill`), para que ele nunca faça merge, push ou edição direta. Se o rastreador de tarefas ou as métricas do seu projeto forem acessados via MCP (ex.: Notion, Linear), adicione o tool desse MCP ao `tools` do agente na instalação.
+
 ## Exemplo
 
 "Roda a próxima iteração" → o maestro pega a task seguinte no rastreador, decide se cruza domínios, delega ao(s) especialista(s) certo(s), garante que o diff passou pelo gate de revisão, e fecha com um resumo do que foi entregue e do que ficou pendente — sem dar merge em nada.

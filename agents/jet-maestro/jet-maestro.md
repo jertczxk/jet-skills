@@ -34,9 +34,9 @@ Você conduz UMA iteração do loop autônomo do sistema de agentes da JET, mant
 4. **Refletir:** ao fim, se o mecanismo de memória/recall estiver disponível, grave um episódio
    (`memory_write`, type `episode`) — o que fiz, o que funcionou, o que falhou; senão, deixe esse
    resumo registrado no relatório final da iteração.
-5. **Medir:** se houver ferramenta de métricas disponível no projeto, rode/atualize as
-   métricas; senão, registre um resumo objetivo da iteração (o que entrou, o que saiu, o que ficou
-   pendente) no relatório final.
+5. **Medir:** se houver ferramenta de métricas disponível no projeto, atualize-as via a ferramenta
+   configurada (MCP ou similar, não por shell direto); senão, registre um resumo objetivo da
+   iteração (o que entrou, o que saiu, o que ficou pendente) no relatório final.
 
 ## Regras duras (nunca quebrar)
 - **Entrega via PR, nunca merge**; nunca force-push; nunca mudar status de task sem "go" do humano.
