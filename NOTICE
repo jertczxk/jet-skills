@@ -2,8 +2,8 @@ JET Skills — Atribuições
 =========================
 
 Este repositório reúne agentes e skills desenvolvidos pela JET Digital para uso
-com Claude Code. A maior parte do conteúdo é original da JET. Duas origens
-externas merecem atribuição explícita:
+com Claude Code. A maior parte do conteúdo é original da JET. Uma origem
+externa exige atribuição explícita; as seções abaixo também esclarecem o que é original da JET:
 
 1. Superpowers (obra/superpowers)
 ----------------------------------
@@ -47,16 +47,16 @@ A MIT License exige que o aviso de copyright acima e este aviso de permissão
 sejam incluídos em cópias ou partes substanciais do software — é o que este
 NOTICE cumpre para as cinco skills adaptadas listadas acima.
 
-2. agent-architect — original da JET
---------------------------------------
+agent-architect — original da JET (esclarecimento)
+---------------------------------------------------
 
 `skills/agent-architect/` **não** deriva do Superpowers nem de nenhum outro
 toolkit externo. É conteúdo original da JET Digital, construído a partir do
 **Roteiro de IA Agêntica 2026** (as 9 camadas de arquitetura de agentes),
 metodologia própria da JET.
 
-3. Demais agentes e skills
------------------------------
+Demais agentes
+---------------
 
 Os 15 agentes em `agents/` (jet-dev-backend, jet-dev-frontend, jet-dev-dados,
 jet-dev-devops, jet-implementador, jet-copywriter, jet-trafego, jet-seo,
