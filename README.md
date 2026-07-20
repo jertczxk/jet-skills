@@ -1,16 +1,18 @@
 # JET Skills
 
-> O sistema de agentes que a JET Digital usa para tocar projetos de dev e de agência com Claude Code — não uma coleção de prompts soltos, mas um time com papéis, fronteiras e um método de trabalho comum.
+> Prompt solto é energia gasta sem direção. Este é o time de agentes que a JET Digital usa no Claude Code — com papéis, fronteiras e um método que se repete em toda tarefa.
 
-A JET não escreve um prompt novo a cada tarefa. Construiu um **time fixo de agentes especializados** — cada um com escopo claro, ferramentas certas e guardrails de segurança — e um punhado de **skills de processo** que garantem que qualquer um deles trabalhe do mesmo jeito: explora antes de decidir, planeja antes de codar, testa antes de implementar, verifica antes de dizer "pronto".
+Na JET, toda decisão tem um porquê. Isso não muda quando quem executa é um agente. Antes de decidir, a gente explora. Antes de codar, planeja. Antes de implementar, testa. Antes de dizer "pronto", verifica.
 
-Este repositório publica esse sistema inteiro: 15 agentes e 6 skills, prontos para instalar no Claude Code.
+Esse método vive em dois lugares: um **time fixo de agentes especializados** — cada um com escopo claro, a ferramenta certa e guardrail de segurança — e um conjunto de **skills de processo** que faz todos eles trabalharem do mesmo jeito. Não é uma coleção de prompts. É uma estrutura.
+
+Este repositório publica o sistema inteiro: 15 agentes e 6 skills, prontos para instalar no Claude Code.
 
 ---
 
 ## O time
 
-15 agentes, agrupados por onde atuam. Cada um entrega em arquivo/commit — nenhum publica em produção nem faz merge sozinho.
+15 agentes, agrupados por onde atuam. Cada um entrega em arquivo ou commit — nenhum publica em produção nem faz merge sozinho. A decisão final é sempre humana, e é de propósito.
 
 ### Dev
 
@@ -46,7 +48,7 @@ Este repositório publica esse sistema inteiro: 15 agentes e 6 skills, prontos p
 
 ## As skills de processo
 
-6 skills que qualquer agente (ou o próprio Claude Code) invoca durante o trabalho — é o que faz o time inteiro seguir o mesmo método.
+Um agente sem método é criatividade sem direção. Estas seis skills são a direção: qualquer agente — ou o próprio Claude Code — as invoca durante o trabalho, e é o que mantém o time inteiro no mesmo passo. Explora, planeja, testa, verifica.
 
 | Skill | O que faz |
 |---|---|
@@ -61,7 +63,7 @@ Este repositório publica esse sistema inteiro: 15 agentes e 6 skills, prontos p
 
 ## Como o sistema se encaixa
 
-Uma feature não vira código direto. Ela passa por um funil de skills, com o `jet-maestro` orquestrando a entrega entre os agentes:
+Sem estrutura, execução é só gasto de energia. Por isso uma ideia não vira código direto: ela passa por um funil de skills, com o `jet-maestro` orquestrando a entrega entre os agentes.
 
 ```mermaid
 flowchart LR
@@ -79,13 +81,13 @@ flowchart LR
     O -. orquestra .-> R
 ```
 
-Na prática: `jet-brainstorm` converge a ideia num design aprovado; `jet-plano` quebra o design em tasks bite-sized; `jet-subagentes` despacha um agente especialista por task; cada task roda em `jet-tdd` (RED → GREEN → REFACTOR); `jet-verificacao` bloqueia qualquer "terminei" sem evidência fresca; e `jet-revisor` audita o diff antes de seguir. O `jet-maestro` é quem fecha o loop sozinho quando o trabalho é autônomo — sem ele, o time roda sob comando direto do humano, um agente de cada vez.
+Cada etapa tem uma função. `jet-brainstorm` converge a ideia num design aprovado. `jet-plano` quebra o design em tasks bite-sized. `jet-subagentes` despacha um especialista por task. Cada task roda em `jet-tdd` — RED → GREEN → REFACTOR, sem atalho. `jet-verificacao` barra qualquer "terminei" sem evidência fresca: comando rodado, output lido. E `jet-revisor` audita o diff antes de seguir. O `jet-maestro` fecha esse loop sozinho quando o trabalho é autônomo — sem ele, o time roda sob comando humano, um agente por vez.
 
 ---
 
 ## Como instalar
 
-Funciona com Claude Code. Copie a pasta do agente ou da skill para o diretório correspondente do seu ambiente:
+Funciona no Claude Code. Copie a pasta do agente ou da skill para o diretório do seu ambiente:
 
 ```bash
 # um agente
@@ -99,19 +101,19 @@ cp -r agents/* ~/.claude/agents/
 cp -r skills/* ~/.claude/skills/
 ```
 
-Cada agente e cada skill tem seu próprio README com o que faz, quando usar e um exemplo — comece por ali antes de instalar.
+Cada agente e cada skill traz o próprio README — o que faz, quando usar e um exemplo. Comece por ali.
 
 ---
 
 ## O que vem a seguir
 
-A JET construiu o **Nexo** para orquestrar esse time num canvas só — [em breve](https://wearejet.digital).
+Um time precisa de palco. A JET construiu o **Nexo** para orquestrar esses agentes num canvas só — [em breve](https://wearejet.digital).
 
 ---
 
 ## Sobre a JET
 
-Desenvolvido e mantido pela [JET Digital](https://wearejet.digital) — estúdio de tecnologia e growth especializado em web design, inteligência comercial, SEO & GEO, performance e sistemas.
+Desenvolvido e mantido pela [JET Digital](https://wearejet.digital) — estúdio de tecnologia e growth especializado em web design, inteligência comercial, SEO & GEO, performance e sistemas. O mesmo método que a gente aplica em cliente, a gente aplica aqui: estrutura antes de execução, resultado que se prova.
 
 Parte deste conteúdo é adaptação de um toolkit de terceiros; a atribuição completa (origem, licença e o que é original da JET) está no [`NOTICE`](./NOTICE).
 
