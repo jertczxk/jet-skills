@@ -1,9 +1,9 @@
 ---
 name: jet-tdd
-description: Use ao implementar qualquer feature ou bugfix, antes de escrever código de implementação. Gatilhos: "implementa isso", "corrige esse bug", "adiciona essa funcionalidade", início de qualquer task de código do AIOS JET (jet-implementador, jet-dev-backend, jet-dev-frontend, jet-dev-dados). Não usar em protótipos descartáveis, código gerado ou arquivos de configuração puros — nesses casos, confirme antes com o humano.
+description: Use ao implementar qualquer feature ou bugfix, antes de escrever código de implementação. Gatilhos: "implementa isso", "corrige esse bug", "adiciona essa funcionalidade", início de qualquer task de código do time de agentes da JET (jet-implementador, jet-dev-backend, jet-dev-frontend, jet-dev-dados). Não usar em protótipos descartáveis, código gerado ou arquivos de configuração puros — nesses casos, confirme antes com o humano.
 ---
 
-# jet-tdd — Test-Driven Development do AIOS JET
+# jet-tdd — Test-Driven Development do time de agentes da JET
 
 ## Visão geral
 
@@ -13,7 +13,7 @@ Escreva o teste primeiro. Veja-o falhar pelo motivo certo. Escreva o código mí
 
 **Violar a letra da regra é violar o espírito da regra.** Não existe "TDD só no espírito".
 
-Esta skill é o padrão de execução de código de qualquer task do AIOS JET — usada por `jet-implementador`, `jet-dev-backend`, `jet-dev-frontend`, `jet-dev-dados` e demais especialistas do time dev. `jet-revisor` cobra evidência de que o ciclo abaixo foi seguido; `jet-subagentes` é quem despacha a task que aciona esta skill.
+Esta skill é o padrão de execução de código de qualquer task do time de agentes da JET — usada por `jet-implementador`, `jet-dev-backend`, `jet-dev-frontend`, `jet-dev-dados` e demais especialistas do time dev. `jet-revisor` cobra evidência de que o ciclo abaixo foi seguido; `jet-subagentes` é quem despacha a task que aciona esta skill.
 
 ## Quando usar
 

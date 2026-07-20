@@ -1,6 +1,6 @@
 ---
 name: jet-plano
-description: "Skill do AIOS JET. Use quando você tiver um spec ou requisitos definidos para uma tarefa multi-etapas, antes de tocar em código. Transforma o design aprovado (saída da jet-brainstorm) em um plano de implementação bite-sized, testável e pronto para execução por subagentes. Gatilhos: 'temos o spec, agora precisamos do plano', 'como vamos dividir isso em tarefas', 'gera o plano de implementação'."
+description: "Skill do sistema de agentes da JET. Use quando você tiver um spec ou requisitos definidos para uma tarefa multi-etapas, antes de tocar em código. Transforma o design aprovado (saída da jet-brainstorm) em um plano de implementação bite-sized, testável e pronto para execução por subagentes. Gatilhos: 'temos o spec, agora precisamos do plano', 'como vamos dividir isso em tarefas', 'gera o plano de implementação'."
 ---
 
 # JET Plano — Escrevendo Planos de Implementação
@@ -13,7 +13,7 @@ Assuma que quem executa é um desenvolvedor competente, mas que não conhece nos
 
 **Anuncie no início:** "Estou usando a skill jet-plano para criar o plano de implementação."
 
-**Salve os planos em:** `docs/aios-jet/plans/YYYY-MM-DD-<nome-da-feature>.md`
+**Salve os planos em:** `docs/jet/plans/YYYY-MM-DD-<nome-da-feature>.md`
 - (Preferências do usuário sobre local do plano sobrescrevem esse padrão)
 
 ## Checagem de escopo
@@ -154,7 +154,7 @@ Se encontrar problemas, corrija inline. Não precisa revisar de novo — só cor
 
 Depois de salvar o plano, ofereça o próximo passo:
 
-**"Plano completo e salvo em `docs/aios-jet/plans/<arquivo>.md`. Próximo passo: execução."**
+**"Plano completo e salvo em `docs/jet/plans/<arquivo>.md`. Próximo passo: execução."**
 
 - **SUB-SKILL OBRIGATÓRIA:** invoque a skill `jet-subagentes`
 - Ela despacha um agente `jet-implementador` fresco por tarefa (ciclo TDD via `jet-tdd`), com revisão de `jet-revisor` entre tarefas

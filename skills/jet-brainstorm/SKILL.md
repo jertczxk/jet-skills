@@ -1,11 +1,11 @@
 ---
 name: jet-brainstorm
-description: "Skill do AIOS JET. Use SEMPRE antes de qualquer trabalho criativo — criar features, construir componentes, adicionar funcionalidade ou alterar comportamento existente. Explora intenção do usuário, requisitos e design antes de qualquer implementação. Gatilhos: 'quero criar/adicionar/mudar algo no produto', 'vamos construir uma feature', início de qualquer projeto ou pedido de mudança de comportamento, mesmo que pareça simples."
+description: "Skill do sistema de agentes da JET. Use SEMPRE antes de qualquer trabalho criativo — criar features, construir componentes, adicionar funcionalidade ou alterar comportamento existente. Explora intenção do usuário, requisitos e design antes de qualquer implementação. Gatilhos: 'quero criar/adicionar/mudar algo no produto', 'vamos construir uma feature', início de qualquer projeto ou pedido de mudança de comportamento, mesmo que pareça simples."
 ---
 
 # JET Brainstorm — Transformar Ideias em Design
 
-Skill própria do AIOS JET / JET Digital para conduzir, em diálogo natural e colaborativo, a transformação de uma ideia em um design/spec pronto para virar plano de implementação.
+Skill própria do sistema de agentes da JET Digital para conduzir, em diálogo natural e colaborativo, a transformação de uma ideia em um design/spec pronto para virar plano de implementação.
 
 Comece entendendo o contexto atual do projeto, depois faça perguntas uma de cada vez para refinar a ideia. Quando o design estiver claro, apresente-o e busque a aprovação do usuário.
 
@@ -25,7 +25,7 @@ Crie uma tarefa para cada item abaixo e complete-as em ordem:
 2. **Fazer perguntas de esclarecimento** — uma de cada vez, entendendo propósito/restrições/critérios de sucesso
 3. **Propor 2-3 abordagens** — com trade-offs e sua recomendação
 4. **Apresentar o design** — em seções proporcionais à complexidade, com aprovação do usuário após cada seção
-5. **Escrever o documento de design** — salvar em `docs/aios-jet/specs/YYYY-MM-DD-<topico>-design.md` e commitar
+5. **Escrever o documento de design** — salvar em `docs/jet/specs/YYYY-MM-DD-<topico>-design.md` e commitar
 6. **Autorrevisão do spec** — checagem rápida inline de placeholders, contradições, ambiguidade, escopo (ver abaixo)
 7. **Usuário revisa o spec escrito** — pedir que o usuário revise o arquivo do spec antes de seguir
 8. **Transição para implementação** — invocar a skill `jet-plano` para criar o plano de implementação
@@ -101,7 +101,7 @@ digraph jet_brainstorm {
 
 **Documentação:**
 
-- Escreva o design validado (spec) em `docs/aios-jet/specs/YYYY-MM-DD-<topico>-design.md`
+- Escreva o design validado (spec) em `docs/jet/specs/YYYY-MM-DD-<topico>-design.md`
   - (Preferências do usuário sobre local do spec sobrescrevem esse padrão)
 - Faça commit do documento de design no git
 
@@ -113,7 +113,7 @@ Depois de escrever o spec, releia com olhos frescos:
 3. **Checagem de escopo:** Está focado o suficiente para um único plano de implementação, ou precisa de decomposição?
 4. **Checagem de ambiguidade:** Algum requisito pode ser interpretado de duas formas diferentes? Se sim, escolha uma e deixe explícita.
 
-Corrija os problemas inline. Não precisa revisar de novo — só corrija e siga em frente.
+Corrija os problemas inline. Não precisa revisar de novo — só corrija e siga em frente. Se a correção alterar o arquivo, faça um novo commit antes do gate de revisão do usuário — a mensagem abaixo assume que o spec no disco já está commitado.
 
 **Gate de revisão do usuário:**
 Depois que a autorrevisão passar, peça que o usuário revise o spec escrito antes de seguir:

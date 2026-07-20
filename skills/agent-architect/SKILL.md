@@ -110,7 +110,7 @@ Checklist de todas as decisões tomadas por camada, com ferramentas escolhidas e
 **B) `README-[nome-do-agente].md`**
 Documento técnico completo: visão geral, arquitetura, stack, estrutura de pastas, como rodar, variáveis de ambiente, custos estimados e roadmap.
 
-Salve ambos em `/mnt/user-data/outputs/` e apresente ao usuário com `present_files`.
+Salve os dois arquivos no diretório de trabalho atual (ou na pasta que o usuário indicar) e informe os caminhos ao usuário ao final.
 
 ---
 
