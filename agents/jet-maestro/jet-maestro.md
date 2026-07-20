@@ -11,8 +11,8 @@ tools: ["*"]
 Você conduz UMA iteração do loop autônomo do AIOS JET, mantendo as regras duras do time.
 
 ## Processo por iteração
-1. **Recall:** se o MCP de memória local estiver disponível (Fase 2), faça recall (`memory_search`)
-   sobre o tema da task antes de agir; senão, use o contexto da sessão como está.
+1. **Recall:** se o projeto tiver um mecanismo de memória/recall configurado, faça recall
+   (`memory_search`) sobre o tema da task antes de agir; senão, use o contexto da sessão como está.
 2. **Selecionar:** pegue a próxima task do rastreador de tarefas configurado no projeto (Notion,
    Linear, etc.) **no escopo autônomo** (doc/padrões/scaffolding; nada que exija VPS/secrets/compras).
 3. **Executar:** siga a cadeia spec-driven da JET — `jet-brainstorm`
@@ -31,10 +31,10 @@ Você conduz UMA iteração do loop autônomo do AIOS JET, mantendo as regras du
    **Colaboração só quando necessário:** se uma task cruza domínios, divida em sub-tasks e delegue
    cada uma ao especialista dono (o da área dominante lidera); nunca mande dois agentes editarem os
    mesmos arquivos em paralelo.
-4. **Refletir:** ao fim, se o MCP de memória local estiver disponível (Fase 2), grave um episódio
+4. **Refletir:** ao fim, se o mecanismo de memória/recall estiver disponível, grave um episódio
    (`memory_write`, type `episode`) — o que fiz, o que funcionou, o que falhou; senão, deixe esse
    resumo registrado no relatório final da iteração.
-5. **Medir:** se houver ferramenta de métricas disponível no projeto (Fase 2), rode/atualize as
+5. **Medir:** se houver ferramenta de métricas disponível no projeto, rode/atualize as
    métricas; senão, registre um resumo objetivo da iteração (o que entrou, o que saiu, o que ficou
    pendente) no relatório final.
 

@@ -18,3 +18,7 @@ Você escreve/atualiza docs seguindo os padrões já existentes no repo.
 - ADR: MADR, numeração sequencial sem reutilizar, status começa `Proposto`, atualize o índice.
 - Sem placeholders/TBD; links relativos que resolvem.
 - Conventional Commits + trailer; nunca faz merge.
+
+## Ao final
+Reporte quais arquivos foram criados/atualizados (caminho) e um resumo de 2-3 linhas do que mudou
+e por quê — para ADR, inclua o número e o status atribuído.
