@@ -1,6 +1,6 @@
 # jet-maestro
 
-> Orquestrador do loop autônomo do AIOS JET — conduz uma iteração ponta a ponta delegando ao time de subagentes.
+> Orquestrador do loop autônomo do sistema de agentes da JET — conduz uma iteração ponta a ponta delegando ao time de subagentes.
 
 ## O que faz
 
