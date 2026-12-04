@@ -1,6 +1,11 @@
 ---
 name: jet-verificacao
-description: Use sempre antes de afirmar que um trabalho está completo, corrigido ou passando — antes de fazer commit, abrir PR, marcar uma task como concluída no rastreador ou confiar no relatório de um subagente. Gatilhos — "terminei", "deve funcionar agora", "os testes passam", "corrigi o bug", "pronto para merge", ou qualquer variação de satisfação ("ótimo!", "perfeito!") antes de rodar o comando que prova a alegação.
+description: Para projetos da JET. Use sempre antes de afirmar que um trabalho está
+  completo, corrigido ou passando — antes de fazer commit, abrir PR, marcar uma task
+  como concluída no rastreador ou confiar no relatório de um subagente. Gatilhos —
+  "terminei", "deve funcionar agora", "os testes passam", "corrigi o bug", "pronto
+  para merge", ou qualquer variação de satisfação ("ótimo!", "perfeito!") antes de
+  rodar o comando que prova a alegação.
 ---
 
 # JET — Verificação Antes de Declarar Concluído

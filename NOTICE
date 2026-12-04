@@ -1,9 +1,9 @@
-JET Skills — Atribuições
-=========================
+JET Skills: atribuições
+=======================
 
 Este repositório reúne agentes e skills desenvolvidos pela JET Digital para uso
-com Claude Code. A maior parte do conteúdo é original da JET. Uma origem
-externa exige atribuição explícita; as seções abaixo também esclarecem o que é original da JET:
+com Claude Code. A maior parte do conteúdo é original da JET. Três origens
+externas exigem atribuição explícita; as seções abaixo também esclarecem o que é original da JET.
 
 1. Superpowers (obra/superpowers)
 ----------------------------------
@@ -11,11 +11,11 @@ externa exige atribuição explícita; as seções abaixo também esclarecem o q
 As skills de processo abaixo são **adaptações** de skills equivalentes do
 toolkit **Superpowers**, de autoria de Jesse Vincent (GitHub: `obra`):
 
-- `skills/jet-brainstorm/`   — adaptado de `brainstorming`
-- `skills/jet-plano/`        — adaptado de `writing-plans`
-- `skills/jet-subagentes/`   — adaptado de `subagent-driven-development`
-- `skills/jet-tdd/`          — adaptado de `test-driven-development`
-- `skills/jet-verificacao/`  — adaptado de `verification-before-completion`
+- `skills/jet-brainstorm/` adaptado de `brainstorming`
+- `skills/jet-plano/`      adaptado de `writing-plans`
+- `skills/jet-subagentes/` adaptado de `subagent-driven-development`
+- `skills/jet-tdd/`        adaptado de `test-driven-development`
+- `skills/jet-verificacao/` adaptado de `verification-before-completion`
 
 Repositório de origem: https://github.com/obra/superpowers
 
@@ -44,16 +44,70 @@ Licença de origem: MIT License, Copyright (c) 2025 Jesse Vincent.
     SOFTWARE.
 
 A MIT License exige que o aviso de copyright acima e este aviso de permissão
-sejam incluídos em cópias ou partes substanciais do software — é o que este
+sejam incluídos em cópias ou partes substanciais do software. É o que este
 NOTICE cumpre para as cinco skills adaptadas listadas acima.
 
-agent-architect — original da JET (esclarecimento)
----------------------------------------------------
+2. Magoo (acessibilidade/magoo)
+--------------------------------
+
+As fichas em `skills/jet-revisao-ui/references/magoo/` são derivadas do
+**Magoo 1.6.0** (https://magoo.cc/pt-br), de Marcelo Sales e da iniciativa
+Tudo é Acessibilidade. Repositório: https://github.com/acessibilidade/magoo.
+O conteúdo autoral é licenciado sob MIT; referências externas citadas em cada
+componente mantêm as próprias licenças. A conversão está descrita em
+`skills/jet-revisao-ui/references/magoo/_LICENCA.md`.
+
+3. Revenue-Centric Design (Richard, @richardrx)
+-----------------------------------------------
+
+`skills/jet-revisao-ui/references/receita.md` traduz em perguntas de revisão
+princípios do **Revenue-Centric Design**, de Richard (@richardrx no X),
+a partir da skill https://github.com/heliocosta-dev/revenue-centric-design.
+Esse arquivo NÃO está sob a licença MIT deste repositório: vale para ele a
+licença de origem, reproduzida abaixo na íntegra, como ela exige.
+
+    Revenue-Centric Design Skill — License & Usage Terms
+    Copyright (c) 2026 the curators of this repository.
+    
+    The underlying ideas, frameworks, examples, and the coined term "Revenue-Centric
+    Design" are the intellectual property of Richard (@richardrx on X) and are used
+    here WITH PERMISSION. This repository is a distilled, translated index of his
+    public posts, shared for educational and reference use.
+    
+    You are granted permission to use, copy, and share this material, subject to ALL
+    of the following conditions:
+    
+    1. ATTRIBUTION. You must retain clear attribution to Richard (@richardrx) and a
+       link to the source. Do not misrepresent the origin of these ideas.
+    
+    2. NO GAMBLING / BETTING / CASINO USE. You may NOT use this material — in whole
+       or in part — to design, build, optimize, market, or grow betting, casino,
+       gambling, or other real-money games-of-chance products or projects (including
+       loot-box and real-money-gaming mechanics). This restriction was set by the
+       original author as an explicit condition of reuse and MUST be preserved in any
+       copy or derivative.
+    
+    3. PRESERVE THESE TERMS. Any copy or derivative work must include this license in
+       full, including the restrictions above.
+    
+    4. NO WARRANTY. This material is provided "AS IS", without warranty of any kind,
+       express or implied. The curators and the original author are not liable for any
+       claim, damages, or other liability arising from its use.
+    
+    Note: Because of the field-of-use restriction in clause 2, this is a
+    SOURCE-AVAILABLE license, not an OSI-approved open-source license.
+
+agent-architect, jet-revisao-ui e app-store-review (conteúdo original da JET)
+-----------------------------------------------------------------------------
 
 `skills/agent-architect/` **não** deriva do Superpowers nem de nenhum outro
 toolkit externo. É conteúdo original da JET Digital, construído a partir do
 **Roteiro de IA Agêntica 2026** (as 9 camadas de arquitetura de agentes),
 metodologia própria da JET.
+
+`skills/app-store-review/` e o restante de `skills/jet-revisao-ui/` (SKILL.md,
+lentes de acabamento visual e de interação, script de conversão) também são
+originais da JET. Só as partes listadas nas seções 2 e 3 vêm de fora.
 
 Demais agentes
 ---------------

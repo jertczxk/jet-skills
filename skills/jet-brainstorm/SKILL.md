@@ -1,6 +1,11 @@
 ---
 name: jet-brainstorm
-description: "Skill do sistema de agentes da JET. Use SEMPRE antes de qualquer trabalho criativo — criar features, construir componentes, adicionar funcionalidade ou alterar comportamento existente. Explora intenção do usuário, requisitos e design antes de qualquer implementação. Gatilhos: 'quero criar/adicionar/mudar algo no produto', 'vamos construir uma feature', início de qualquer projeto ou pedido de mudança de comportamento, mesmo que pareça simples."
+description: 'Para projetos da JET. Skill do sistema de agentes da JET. Use SEMPRE
+  antes de qualquer trabalho criativo — criar features, construir componentes, adicionar
+  funcionalidade ou alterar comportamento existente. Explora intenção do usuário,
+  requisitos e design antes de qualquer implementação. Gatilhos: ''quero criar/adicionar/mudar
+  algo no produto'', ''vamos construir uma feature'', início de qualquer projeto ou
+  pedido de mudança de comportamento, mesmo que pareça simples.'
 ---
 
 # JET Brainstorm — Transformar Ideias em Design
