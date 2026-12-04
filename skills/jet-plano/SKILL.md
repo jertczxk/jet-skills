@@ -1,6 +1,11 @@
 ---
 name: jet-plano
-description: "Skill do sistema de agentes da JET. Use quando você tiver um spec ou requisitos definidos para uma tarefa multi-etapas, antes de tocar em código. Transforma o design aprovado (saída da jet-brainstorm) em um plano de implementação bite-sized, testável e pronto para execução por subagentes. Gatilhos: 'temos o spec, agora precisamos do plano', 'como vamos dividir isso em tarefas', 'gera o plano de implementação'."
+description: 'Para projetos da JET. Skill do sistema de agentes da JET. Use quando
+  você tiver um spec ou requisitos definidos para uma tarefa multi-etapas, antes de
+  tocar em código. Transforma o design aprovado (saída da jet-brainstorm) em um plano
+  de implementação bite-sized, testável e pronto para execução por subagentes. Gatilhos:
+  ''temos o spec, agora precisamos do plano'', ''como vamos dividir isso em tarefas'',
+  ''gera o plano de implementação''.'
 ---
 
 # JET Plano — Escrevendo Planos de Implementação
@@ -51,7 +56,7 @@ Uma tarefa é a menor unidade que carrega seu próprio ciclo de teste e que vale
 ```markdown
 # Plano de Implementação: [Nome da Feature]
 
-> **Para quem for executar:** SUB-SKILL OBRIGATÓRIA: use a skill `jet-subagentes` para implementar este plano tarefa por tarefa, com um agente `jet-implementador` por tarefa e revisão via `jet-revisor` entre tarefas. Passos usam sintaxe de checkbox (`- [ ]`) para rastreamento.
+> **Para quem for executar:** SUB-SKILL PARA EXECUÇÃO DELEGADA: use a skill `jet-subagentes` para implementar este plano tarefa por tarefa, com um agente `jet-implementador` por tarefa e revisão via `jet-revisor` entre tarefas. Passos usam sintaxe de checkbox (`- [ ]`) para rastreamento.
 
 **Objetivo:** [Uma frase descrevendo o que isso constrói]
 
@@ -156,6 +161,8 @@ Depois de salvar o plano, ofereça o próximo passo:
 
 **"Plano completo e salvo em `docs/aios-jet/plans/<arquivo>.md`. Próximo passo: execução."**
 
-- **SUB-SKILL OBRIGATÓRIA:** invoque a skill `jet-subagentes`
+- **SUB-SKILL PARA EXECUÇÃO DELEGADA:** invoque a skill `jet-subagentes`
 - Ela despacha um agente `jet-implementador` fresco por tarefa (ciclo TDD via `jet-tdd`), com revisão de `jet-revisor` entre tarefas
 - Ao final de cada tarefa (ou do plano completo, conforme o fluxo de `jet-subagentes`), rode a skill `jet-verificacao` antes de declarar qualquer coisa como concluída — evidência antes de afirmação
+
+Neste Mac, a execução delegada depende de `jet-subagentes`, `jet-implementador` e `jet-revisor`. Se faltarem, entregue o plano e sinalize a dependência.

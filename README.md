@@ -1,91 +1,91 @@
 # JET Skills
 
-> O sistema de agentes que a JET Digital usa para tocar projetos de dev e de agência com Claude Code — não uma coleção de prompts soltos, mas um time com papéis, fronteiras e um método de trabalho comum.
+O time de agentes e as skills de processo que a JET Digital usa no dia a dia com Claude Code. São 15 agentes com papel e limite definidos e 8 skills que fazem todos trabalharem do mesmo jeito: explorar antes de decidir, planejar antes de codar, testar antes de implementar e provar antes de dizer "pronto".
 
-A JET não escreve um prompt novo a cada tarefa. Construiu um **time fixo de agentes especializados** — cada um com escopo claro, ferramentas certas e guardrails de segurança — e um punhado de **skills de processo** que garantem que qualquer um deles trabalhe do mesmo jeito: explora antes de decidir, planeja antes de codar, testa antes de implementar, verifica antes de dizer "pronto".
-
-Este repositório publica esse sistema inteiro: 15 agentes e 6 skills, prontos para instalar no Claude Code.
-
----
+Nenhum agente publica em produção nem faz merge. Cada um entrega em arquivo, commit ou pull request, e quem aprova é uma pessoa.
 
 ## O time
-
-15 agentes, agrupados por onde atuam. Cada um entrega em arquivo/commit — nenhum publica em produção nem faz merge sozinho.
 
 ### Dev
 
 | Agente | O que faz |
 |---|---|
-| [`jet-dev-backend`](agents/jet-dev-backend/) | Lógica de servidor, APIs e serviços — TDD do início ao fim, na stack de backend do projeto. |
-| [`jet-dev-frontend`](agents/jet-dev-frontend/) | HTML/CSS/JavaScript e o framework do projeto — UI, acessibilidade e testes E2E, em TDD. |
-| [`jet-dev-dados`](agents/jet-dev-dados/) | PostgreSQL: schema, migrações, índices e performance de query, sempre com baseline medido antes/depois. |
-| [`jet-dev-devops`](agents/jet-dev-devops/) | Containers, CI/CD e deploy — infra como código, rollback documentado antes de qualquer deploy. |
-| [`jet-implementador`](agents/jet-implementador/) | Generalista do time dev — implementa uma task de um plano em TDD, sem especialidade fixa. |
+| [`jet-dev-backend`](agents/jet-dev-backend/) | Lógica de servidor, APIs e serviços, em TDD, na stack do projeto. |
+| [`jet-dev-frontend`](agents/jet-dev-frontend/) | Interface no framework do projeto, acessibilidade e testes E2E, em TDD. |
+| [`jet-dev-dados`](agents/jet-dev-dados/) | PostgreSQL: schema, migrações, índices e performance de query, com medição antes e depois. |
+| [`jet-dev-devops`](agents/jet-dev-devops/) | Containers, CI/CD e deploy. Infra como código e rollback escrito antes de qualquer deploy. |
+| [`jet-implementador`](agents/jet-implementador/) | Generalista: implementa uma task de um plano em TDD quando ela não é de uma especialidade só. |
 
 ### Agência
 
 | Agente | O que faz |
 |---|---|
-| [`jet-copywriter`](agents/jet-copywriter/) | Copy de anúncio, página, e-mail e CTA — ângulo de persuasão e tom de voz por marca. |
-| [`jet-trafego`](agents/jet-trafego/) | Estrutura de campanha, criativos, segmentação e leitura de métrica em Meta Ads e Google Ads. |
-| [`jet-seo`](agents/jet-seo/) | Pesquisa de keyword, briefs de artigo, clusters de conteúdo e otimização on-page. |
-| [`jet-designer`](agents/jet-designer/) | Layout, wireframes, protótipos navegáveis, Figma e design system. |
-| [`jet-analista-dados`](agents/jet-analista-dados/) | Dashboards, GA4 e relatório de performance traduzido em insight de negócio. |
-| [`jet-gestor-projetos`](agents/jet-gestor-projetos/) | Transforma pedido de cliente em tarefas com dono e prazo, acompanha status e destrava bloqueio. |
+| [`jet-copywriter`](agents/jet-copywriter/) | Copy de anúncio, página, e-mail e CTA, no tom de voz da marca do cliente. |
+| [`jet-trafego`](agents/jet-trafego/) | Campanha, criativo, segmentação e leitura de métrica em Meta Ads e Google Ads. |
+| [`jet-seo`](agents/jet-seo/) | Keyword, brief de artigo, cluster de conteúdo e otimização on-page. |
+| [`jet-designer`](agents/jet-designer/) | Layout, wireframe, protótipo navegável, Figma e design system. |
+| [`jet-analista-dados`](agents/jet-analista-dados/) | Dashboard, GA4 e relatório de performance com recomendação de negócio. |
+| [`jet-gestor-projetos`](agents/jet-gestor-projetos/) | Transforma pedido de cliente em tarefas com dono e prazo e acompanha o status. |
 
 ### Processo
 
 | Agente | O que faz |
 |---|---|
-| [`jet-maestro`](agents/jet-maestro/) | Orquestra o loop autônomo do time — pega a próxima task, delega ao especialista certo, registra o resultado. |
-| [`jet-revisor`](agents/jet-revisor/) | Revisa o diff de uma task em dois eixos — conformidade com o spec e qualidade/segurança — só leitura. |
-| [`jet-pesquisador`](agents/jet-pesquisador/) | Deep research multi-fonte na web, verificado de forma adversarial, com relatório citado. |
-| [`jet-doc`](agents/jet-doc/) | Escreve e atualiza documentação de engenharia — ADR, README, PRD, runbooks. |
+| [`jet-maestro`](agents/jet-maestro/) | Conduz o loop autônomo: pega a próxima task no rastreador, delega ao especialista e registra o resultado. |
+| [`jet-revisor`](agents/jet-revisor/) | Revisa o diff de uma task em dois eixos, conformidade com o spec e qualidade/segurança. Só leitura. |
+| [`jet-pesquisador`](agents/jet-pesquisador/) | Pesquisa em várias fontes, confere cada alegação e entrega relatório com links. |
+| [`jet-doc`](agents/jet-doc/) | Escreve e atualiza documentação: ADR, README, PRD e runbook. |
 
----
+## As skills
 
-## As skills de processo
-
-6 skills que qualquer agente (ou o próprio Claude Code) invoca durante o trabalho — é o que faz o time inteiro seguir o mesmo método.
+### Método
 
 | Skill | O que faz |
 |---|---|
-| [`agent-architect`](skills/agent-architect/) | Guia estruturado para planejar a arquitetura de um agente de IA, camada por camada, com custo estimado. |
-| [`jet-brainstorm`](skills/jet-brainstorm/) | Transforma uma ideia solta em design aprovado pelo usuário, antes de qualquer linha de código. |
-| [`jet-plano`](skills/jet-plano/) | Transforma um spec aprovado em plano de implementação bite-sized, pronto para execução por subagentes. |
-| [`jet-subagentes`](skills/jet-subagentes/) | Executa um plano despachando um subagente por tarefa, com revisão em cada gate. |
-| [`jet-tdd`](skills/jet-tdd/) | Impõe o ciclo RED → GREEN → REFACTOR → commit em qualquer mudança de código. |
-| [`jet-verificacao`](skills/jet-verificacao/) | Exige evidência de verificação fresca — comando rodado e output lido — antes de qualquer alegação de "pronto". |
+| [`jet-brainstorm`](skills/jet-brainstorm/) | Leva uma ideia solta a um design aprovado, antes de qualquer código. |
+| [`jet-plano`](skills/jet-plano/) | Quebra o design aprovado em tasks pequenas e testáveis, prontas para subagentes. |
+| [`jet-subagentes`](skills/jet-subagentes/) | Executa o plano com um subagente por task e revisão entre uma e outra. |
+| [`jet-tdd`](skills/jet-tdd/) | Ciclo RED, GREEN, REFACTOR e commit em toda mudança de código. |
+| [`jet-verificacao`](skills/jet-verificacao/) | Bloqueia qualquer "terminei" sem um comando rodado e a saída lida. |
 
----
+### Revisão e entrega
 
-## Como o sistema se encaixa
+| Skill | O que faz |
+|---|---|
+| [`jet-revisao-ui`](skills/jet-revisao-ui/) | Revisa tela ou componente por três lentes: acabamento visual, receita e acessibilidade. Gate do `jet-designer` e do `jet-dev-frontend`. |
+| [`app-store-review`](skills/app-store-review/) | Varredura de pré-envio para App Store e Google Play, estratégia de envio e resposta a rejeição. |
 
-Uma feature não vira código direto. Ela passa por um funil de skills, com o `jet-maestro` orquestrando a entrega entre os agentes:
+### Arquitetura
+
+| Skill | O que faz |
+|---|---|
+| [`agent-architect`](skills/agent-architect/) | Planeja a arquitetura de um agente de IA camada por camada, com custo estimado. |
+
+## Como o fluxo se encaixa
 
 ```mermaid
 flowchart LR
-    I[Ideia / pedido] --> B(jet-brainstorm)
+    I[Pedido] --> B(jet-brainstorm)
     B --> P(jet-plano)
     P --> S(jet-subagentes)
     S --> T(jet-tdd)
     T --> V(jet-verificacao)
     V --> R(jet-revisor)
-    R --> M[Pronto para merge]
+    V --> U(jet-revisao-ui)
+    R --> H[Preview e aprovação humana]
+    U --> H
 
     O{{jet-maestro}} -. orquestra .-> S
-    O -. orquestra .-> T
-    O -. orquestra .-> V
     O -. orquestra .-> R
 ```
 
-Na prática: `jet-brainstorm` converge a ideia num design aprovado; `jet-plano` quebra o design em tasks bite-sized; `jet-subagentes` despacha um agente especialista por task; cada task roda em `jet-tdd` (RED → GREEN → REFACTOR); `jet-verificacao` bloqueia qualquer "terminei" sem evidência fresca; e `jet-revisor` audita o diff antes de seguir. O `jet-maestro` é quem fecha o loop sozinho quando o trabalho é autônomo — sem ele, o time roda sob comando direto do humano, um agente de cada vez.
+Uma mudança começa no `jet-brainstorm` e só vira código depois de ter design aprovado e plano. Cada task roda em TDD, passa pela `jet-verificacao` e pela revisão (`jet-revisor` para o diff, `jet-revisao-ui` quando muda tela). Depois vai para um ambiente de preview, e a pessoa responsável aprova o merge e a ida para produção.
 
----
+O `jet-maestro` fecha o loop quando o trabalho é autônomo. Sem ele, o time roda sob comando direto, um agente por vez.
 
-## Como instalar
+## Instalação
 
-Funciona com Claude Code. Copie a pasta do agente ou da skill para o diretório correspondente do seu ambiente:
+Copie a pasta do agente ou da skill para o diretório correspondente do Claude Code:
 
 ```bash
 # um agente
@@ -94,27 +94,15 @@ cp -r agents/jet-dev-backend ~/.claude/agents/
 # uma skill
 cp -r skills/jet-tdd ~/.claude/skills/
 
-# o time inteiro
+# tudo
 cp -r agents/* ~/.claude/agents/
 cp -r skills/* ~/.claude/skills/
 ```
 
-Cada agente e cada skill tem seu próprio README com o que faz, quando usar e um exemplo — comece por ali antes de instalar.
+Cada agente e cada skill tem um README com o que faz e quando usar.
 
----
+## Licença e atribuições
 
-## O que vem a seguir
+MIT, com exceções. Cinco skills de método são adaptações do [Superpowers](https://github.com/obra/superpowers), de Jesse Vincent (MIT). A `jet-revisao-ui` usa fichas do [Magoo](https://magoo.cc/pt-br) (MIT) e perguntas derivadas do Revenue-Centric Design, de Richard ([@richardrx](https://x.com/richardrx)), cujo arquivo segue a licença de origem e não pode ser usado em produto de aposta, cassino ou jogo de azar. Detalhes no [`NOTICE`](./NOTICE).
 
-A JET construiu o **Nexo** para orquestrar esse time num canvas só — [em breve](https://wearejet.digital).
-
----
-
-## Sobre a JET
-
-Desenvolvido e mantido pela [JET Digital](https://wearejet.digital) — estúdio de tecnologia e growth especializado em web design, inteligência comercial, SEO & GEO, performance e sistemas.
-
-Parte deste conteúdo é adaptação de um toolkit de terceiros; a atribuição completa (origem, licença e o que é original da JET) está no [`NOTICE`](./NOTICE).
-
----
-
-*Feito em Criciúma, SC.*
+Mantido pela [JET Digital](https://wearejet.digital).

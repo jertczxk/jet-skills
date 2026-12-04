@@ -1,6 +1,11 @@
 ---
 name: jet-tdd
-description: Use ao implementar qualquer feature ou bugfix, antes de escrever código de implementação. Gatilhos: "implementa isso", "corrige esse bug", "adiciona essa funcionalidade", início de qualquer task de código do time de agentes da JET (jet-implementador, jet-dev-backend, jet-dev-frontend, jet-dev-dados). Não usar em protótipos descartáveis, código gerado ou arquivos de configuração puros — nesses casos, confirme antes com o humano.
+description: 'Para projetos da JET. Use ao implementar qualquer feature ou bugfix,
+  antes de escrever código de implementação. Gatilhos: "implementa isso", "corrige
+  esse bug", "adiciona essa funcionalidade", início de qualquer task de código do
+  time de agentes da JET (jet-implementador, jet-dev-backend, jet-dev-frontend, jet-dev-dados).
+  Não usar em protótipos descartáveis, código gerado ou arquivos de configuração puros
+  — nesses casos, confirme antes com o humano.'
 ---
 
 # jet-tdd — Test-Driven Development do time de agentes da JET
